@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vietnamese Cuisine Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <header id="top">
+    <h1>Vietnamese Cuisine Portfolio</h1>
+    <p>A responsive web portfolio showcasing traditional Vietnamese dishes, adapted from a template with accessibility and user preference support.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="dishes-heading">
+      <h2 id="dishes-heading">Signature Vietnamese Dishes</h2>
+      <p>Hover or press Tab to focus on any dish card below. Resize the viewport or toggle dark mode and reduced motion in your system settings.</p>
+
+      <div class="portfolio-grid">
+        <article class="card" data-detail="Bun Cha &amp; Grilled Pork: Served with rice vermicelli, fresh herbs, and sweet-savory dipping sauce on a woven tray.">
+          <img src="images/1.png" alt="Grilled pork with vermicelli noodles, fresh herbs, and dipping sauce on a woven tray">
+          <h3>Grilled Pork &amp; Vermicelli</h3>
+          <p>Savory grilled meat paired with herbs and dipping sauce.</p>
+        </article>
+
+        <article class="card" data-detail="Vietnamese Beef Noodle Soup (Pho): Aromatic broth with rice noodles, tender beef slices, bean sprouts, and fresh herbs.">
+          <img src="images/2.png" alt="Traditional Vietnamese beef noodle soup served with fresh herbs, bean sprouts, and chili">
+          <h3>Vietnamese Beef Pho</h3>
+          <p>Fragrant broth, rice noodles, herbs, and chili garnish.</p>
+        </article>
+
+        <article class="card" data-detail="Crispy Fried Spring Rolls (Nem Ran / Cha Gio): Golden rolls with crisp lettuce and chili fish sauce.">
+          <img src="images/3.png" alt="Crispy fried spring rolls with fresh lettuce and chili dipping sauce">
+          <h3>Crispy Spring Rolls</h3>
+          <p>Golden fried rolls served with lettuce and dipping sauce.</p>
+        </article>
+
+        <article class="card" data-detail="Fermented Pork Rolls (Nem Chua): Wrapped in banana leaves with garlic, chili, and fresh leaves for a tangy flavor.">
+          <img src="images/4.png" alt="Fermented pork rolls wrapped in banana leaves with garlic and chili">
+          <h3>Banana Leaf Pork Rolls</h3>
+          <p>Tangy pork rolls wrapped in banana leaves with garlic and chili.</p>
+        </article>
+      </div>
+
+      <p id="dish-detail" aria-live="polite">Hover or focus on a dish card to view its description here.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#top">Back to Top</a>
+  </footer>
+</body>
+
+</html>
